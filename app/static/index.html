@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>תמלול</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/styles.css?v=1796250007" />
+</head>
+<body>
+  <header class="header">
+    <div class="title" id="pageTitle">עוזרים לתמלל</div>
+    <div class="subtitle">לחצו על הפליי, הקשיבו, וכתבו מה נאמר</div>
+    <div class="subtitle" id="stats"></div>
+    <div class="subtitle chat-filter" id="srcFilter" hidden>מקור: <select id="srcSelect"></select></div>
+    <div class="subtitle chat-filter" id="chatFilter" hidden>
+      צ׳אט: <select id="chatSelect"></select>
+    </div>
+    <form class="subtitle jump-form" id="jumpForm">
+      דילוג לפריט מס׳ <input type="number" id="jumpTo" min="1" inputmode="numeric" />
+      <button type="submit" class="link-btn">מעבר</button>
+    </form>
+    <div class="subtitle" id="whoami" hidden>
+      מתמלל/ת: <strong id="whoName"></strong>
+      <button type="button" id="changeName" class="link-btn">החלפה</button>
+    </div>
+    <div class="review-banner" id="reviewBanner" hidden>מצב בדיקה: עוברים על תמלולים קיימים ומתקנים אם צריך</div>
+  </header>
+
+  <div class="name-overlay" id="nameOverlay" hidden>
+    <form class="name-box" id="nameForm">
+      <div class="name-title">מה השם שלך?</div>
+      <div class="subtitle">השם נשמר עם כל תמלול, כדי שנדע מי תמלל מה.</div>
+      <input type="text" id="nameInput" autocomplete="name" maxlength="80" required placeholder="השם שלך" />
+      <button type="submit" class="btn">המשך</button>
+    </form>
+  </div>
+
+  <main class="container">
+    <div id="cards"></div>
+
+    <div class="actions">
+      <button id="saveItem" class="btn">שמירה</button>
+      <button id="nextItem" class="btn btn-secondary">הבא</button>
+      <button id="shareItem" class="btn btn-secondary">קישור להקלטה</button>
+      <span id="status" class="status"></span>
+    </div>
+  </main>
+
+  <script src="static/app.js?v=1796250007"></script>
+</body>
+</html>

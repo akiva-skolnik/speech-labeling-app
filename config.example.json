@@ -1,0 +1,12 @@
+{
+  "audio_folders": ["./audio"],
+  "labels_path": "./data/labels.db",
+  "dataset_path": "./data/no_dataset.json",
+  "fixes_path": "./data/no_fixes.jsonl",
+  "suggestions_path": ["./data/suggestions.csv"],
+  "scan_audio": true,
+  "queue_folders": ["whatsapp_1", "phone_1"],
+  "display_name": "דנה",
+  "speaker_gender": "f",
+  "order": "confidence_mid"
+}
