@@ -1,7 +1,7 @@
 # Speech labeling app
 
 A small web app (FastAPI + SQLite + plain JS) for family and friends to transcribe one person's recordings, for
-training a personal speech recognizer (see [atypical-speech-asr](../atypical-speech-asr)). It is in Hebrew (RTL), made
+training a personal speech recognizer (see [atypical-speech-asr](https://github.com/akiva-skolnik/atypical-speech-asr)). It is in Hebrew (RTL), made
 for phones, and needs no accounts.
 
 - One clip at a time: play it, read the model's suggestion, fix it, save. Or mark **skip** (not understood) or **not
