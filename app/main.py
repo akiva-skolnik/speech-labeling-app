@@ -473,7 +473,7 @@ app = FastAPI()
 
 @app.on_event("shutdown")
 def close_db() -> None:
-    # Fold the WAL into labels_all.db and close, so after `docker stop` the .db alone is complete (no -wal/-shm left).
+    # Fold the WAL into the DB file and close, so after `docker stop` the .db alone is complete (no -wal/-shm left).
     try:
         conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
         conn.close()
